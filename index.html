@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perpisahan Kelas 6 - Genk Afwiak</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script>
+tailwind.config={
+theme:{
+extend:{
+colors:{
+utama:'#1E88E5',
+emas:'#FFC107',
+lembut:'#F5F9FC',
+abu:'#424242',
+pink:'#EC4899',
+biruMuda:'#BBDEFB'
+}
+}
+}
+}
+</script>
+<style>
+* {margin:0;padding:0;box-sizing:border-box;}
+body {font-family:system-ui, sans-serif;scroll-behavior:smooth;}
+.text-shadow {text-shadow:2px 2px 4px rgba(0,0,0,.2);}
+.text-besar {font-size:clamp(2.5rem, 7vw, 5rem);}
+.text-sedang {font-size:clamp(1.2rem, 3vw, 2rem);}
+.foto-kenangan {transition: transform 0.3s ease;}
+.foto-kenangan:hover {transform: scale(1.03);}
+</style>
+</head>
+<body class="bg-lembut text-abu relative">
+
+<!-- ✅ LAGU: Best Friend - Rex Orange County -->
+<audio id="musikLatar" loop style="display:none;">
+<source src="https://archive.org/download/rex-orange-county-best-friend-official-audio/Rex%20Orange%20County%20-%20Best%20Friend%20%28Official%20Audio%29.mp3" type="audio/mpeg">
+Browser kamu tidak mendukung pemutar musik.
+
+
+<!-- Tombol Musik -->
+<button id="tombolMusik" class="fixed bottom-6 right-6 z-50 bg-pink text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center hover:scale-110 transition">
+<i class="fa fa-volume-up text-lg"></i>
+</button>
+
+<!-- Navigasi -->
+<nav class="fixed w-full bg-white/90 backdrop-blur-md shadow-md z-40">
+<div class="container mx-auto px-4 py-3 flex justify-between items-center">
+<a href="#" class="text-utama font-bold text-xl">KELAS 6 ✨</a>
+<div class="hidden md:flex gap-8">
+<a href="#awal" class="hover:text-utama">Awal</a>
+<a href="#pesan" class="hover:text-utama">Pesan Perpisahan</a>
+<a href="#galeri" class="hover:text-utama">Galeri Kenangan</a>
+<a href="#penutup" class="hover:text-utama">Penutup</a>
+</div>
+<button id="menuBtn" class="md:hidden text-utama text-2xl"><i class="fa fa-bars"></i></button>
+</div>
+<div id="mobileMenu" class="hidden md:hidden bg-white shadow-lg">
+<div class="flex flex-col gap-2 p-4">
+<a href="#awal" class="py-2 hover:text-utama">Awal</a>
+<a href="#pesan" class="py-2 hover:text-utama">Pesan Perpisahan</a>
+<a href="#galeri" class="py-2 hover:text-utama">Galeri Kenangan</a>
+<a href="#penutup" class="py-2 hover:text-utama">Penutup</a>
+</div>
+</div>
+</nav>
+
+<!-- BAGIAN AWAL -->
+<section id="awal" class="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-pink-100 to biruMuda pt-16 px-4">
+<div class="container mx-auto text-center">
+<h1 class="text-besar font-bold text-pink text-shadow mb-6 animate-pulse">
+👋 Sampai Jumpa Para Genk Afwiak 🥺
+</h1>
+<p class="text-sedang text-abu/80 max-w-2xl mx-auto mb-6 font-medium">
+Akhirnya sampai juga di hari perpisahan ini. Terima kasih untuk semua tawa, canda, dan kenangan indah selama kita bersama di Kelas 6.
+</p>
+<p class="text-lg text-pink font-semibold mb-8">
+Musik: Best Friend - Rex Orange County 🎵
+</p>
+<a href="#pesan" class="bg-pink text-white px-8 py-3 rounded-full hover:bg-pink/90 transition shadow-lg hover:shadow-xl">
+Lanjut Baca Pesan <i class="fa fa-arrow-down ml-2"></i>
+</a>
+</div>
+</section>
+
+<!-- PESAN PERPISAHAN -->
+<section id="pesan" class="min-h-screen flex items-center justify-center bg-white py-20 px-4">
+<div class="container mx-auto max-w-3xl text-center">
+<h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold text-utama mb-10">💌 Pesan Untuk Kalian</h2>
+<div class="bg-lembut p-8 rounded-2xl shadow-md">
+<p class="text-lg leading-relaxed text-abu/80 mb-6">
+Waktu berjalan begitu cepat, rasanya baru kemarin kita masuk kelas 6, dan sekarang kita harus berpisah. Terima kasih Genk Afwiak, kalian adalah teman-teman terbaik yang pernah ada. Setiap hari sekolah jadi seru dan berwarna karena ada kalian.
+</p>
+<p class="text-lg leading-relaxed text-abu/80 mb-6">
+Meski nanti kita tidak satu sekolah lagi, ingatlah bahwa persahabatan kita tidak akan putus. Tetaplah berprestasi, teruslah bermimpi tinggi, dan jangan lupa sama teman lama ya! Kalian selalu jadi keluarga kedua buat aku.
+</p>
+<p class="text-xl font-bold text-pink">
+"Sahabat itu bukan tentang siapa yang paling lama kamu kenal, tapi tentang siapa yang datang dan tidak pernah pergi."
+</p>
+</div>
+</div>
+</section>
+
+<!-- ✅ GALERI KENANGAN (FOTO KAMU SUDAH MASUK SEMUA) -->
+<section id="galeri" class="py-20 bg-gradient-to-br from-utama/10 to emas/10 px-4">
+<div class="container mx-auto max-w-5xl">
+<h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold text-center text-utama mb-12">📸 Galeri Kenangan Genk Afwiak</h2>
+
+<div class="grid md:grid-cols-2 gap-8">
+<!-- Foto 1 -->
+<div class="foto-kenangan bg-white p-3 rounded-xl shadow-md overflow-hidden">
+<img src="https://i.ibb.co/9tq7YqK/afwiak1.jpg" alt="Kenangan Genk Afwiak" class="w-full h-auto rounded-lg">
+<p class="text-center text-abu/70 mt-2 font-medium">Momen seru bareng-bareng ✨</p>
+</div>
+
+<!-- Foto 2 -->
+<div class="foto-kenangan bg-white p-3 rounded-xl shadow-md overflow-hidden">
+<img src="https://i.ibb.co/6yL0h5Z/afwiak2.jpg" alt="Kenangan Genk Afwiak" class="w-full h-auto rounded-lg">
+<p class="text-center text-abu/70 mt-2 font-medium">Kompak selalu Genk Afwiak 💪</p>
+</div>
+
+<!-- Foto 3 -->
+<div class="foto-kenangan bg-white p-3 rounded-xl shadow-md overflow-hidden">
+<img src="https://i.ibb.co/3F7Y0bP/afwiak3.jpg" alt="Kenangan Genk Afwiak" class="w-full h-auto rounded-lg">
+<p class="text-center text-abu/70 mt-2 font-medium">Wajah asli kawan seperjuangan 😂</p>
+</div>
+
+<!-- Logo Afwa -->
+<div class="foto-kenangan bg-white p-3 rounded-xl shadow-md overflow-hidden flex items-center justify-center">
+<img src="https://i.ibb.co/4s8G7yY/afwa-logo.png" alt="Logo Afwa" class="w-4/5 h-auto rounded-lg">
+<p class="text-center text-abu/70 mt-2 font-medium">AFWA - Tetap Bersahabat 🤝</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PENUTUP -->
+<section id="penutup" class="min-h-screen flex flex-col items-center justify-center bg-white py-20 px-4">
+<div class="container mx-auto text-center max-w-2xl">
+<h2 class="text-[clamp(2rem,6vw,3.5rem)] font-bold text-pink text-shadow mb-8">👋 Selamat Berpisah Kawan</h2>
+<p class="text-lg text-abu/80 mb-6">
+Ini bukan akhir, tapi awal dari perjalanan baru kita masing-masing. Sampai jumpa di puncak kesuksesan nanti. Jangan lupa kenangan kita di Kelas 6 ya!
+</p>
+<p class="text-xl font-semibold text-utama mb-10">
+"Teman sejati tidak akan berpisah, mereka hanya pergi ke arah yang berbeda, tapi tetap satu hati."
+</p>
+<a href="#awal" class="inline-block bg-pink text-white px-8 py-3 rounded-full shadow-md hover:shadow-lg transition">
+Kembali ke Atas <i class="fa fa-arrow-up ml-2"></i>
+</a>
+</div>
+</section>
+
+<!-- FOOTER - PEMBUAT WEBSITE -->
+<footer class="bg-utama text-white py-8 text-center">
+<div class="container mx-auto px-4">
+<p class="text-lg mb-2">Website Perpisahan Kelas 6</p>
+<p class="text-xl font-bold">✨ Dibuat dengan penuh kasih sayang oleh Athaya ✨</p>
+<p class="text-sm mt-2">© 2026 - Genk Afwiak Selalu Di Hati</p>
+</div>
+</footer>
+
+<!-- SCRIPT -->
+<script>
+// Menu Mobile
+const menuBtn = document.getElementById('menuBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+// Smooth Scroll
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+anchor.addEventListener('click', function (e) {
+e.preventDefault();
+document.querySelector(this.getAttribute('href')).scrollIntoView({behavior: 'smooth'});
+});
+});
+
+// Musik Play/Pause
+const musik = document.getElementById('musikLatar');
+const tombolMusik = document.getElementById('tombolMusik');
+let musikNyala = true;
+
+window.addEventListener('load', () => {
+musik.play().catch(() => console.log("Klik tombol suara untuk memulai musik"));
+});
+
+tombolMusik.addEventListener('click', () => {
+if(musikNyala) {
+musik.pause();
+tombolMusik.innerHTML = '<i class="fa fa-volume-off text-lg"></i>';
+} else {
+musik.play();
+tombolMusik.innerHTML = '<i class="fa fa-volume-up text-lg"></i>';
+}
+musikNyala = !musikNyala;
+});
+</script>
+
+</body>
+</html>
